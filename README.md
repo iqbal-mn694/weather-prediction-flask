@@ -1,7 +1,7 @@
 
 # Prediksi Curah Hujan (Backend)
 
-This is a project for detection Mendong plant disease
+This is a Backend project for prediksi curah hujan
 
 ## Prerequisites
 

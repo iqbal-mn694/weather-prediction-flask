@@ -1,5 +1,5 @@
 
-# Deteksi Curah Hujan (Backend)
+# Prediksi Curah Hujan (Backend)
 
 This is a project for detection Mendong plant disease
 
